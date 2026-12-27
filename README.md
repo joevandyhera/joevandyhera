@@ -2,7 +2,7 @@
 
 ### Hi there 👋
 
-I'm **Nevandio Hera Joevandy**, an **Informatics (Artificial Intelligence)** student & developer based in Indonesia.
+I'm **Nevandio Hera Joevandy**, an Informatics student & developer based in Indonesia.
 
 🎓 Active Student in **Informatics — Artificial Intelligence** at **Ciputra University Surabaya** <br>
 👨‍🏫 **Experienced Coding Teacher** <br>
